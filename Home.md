@@ -15,7 +15,6 @@
 response: {
   data: [
     {
-      id: number,
       questions: [
         {
           question: ['Рус слова', 'Кырг слова'], 

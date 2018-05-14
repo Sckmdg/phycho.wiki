@@ -22,7 +22,7 @@ response: {
           value: null
         }
       ]
-    },
+    }
   ]
 }
 ```

@@ -29,13 +29,13 @@ response: {
 
 * **Get Voted**
 
-**Description:** Method return list with people who voted on 2 voting
+**Description:** Method return list with people who voted on 2 voting (presidents or parlaments)
 
 **Endpoint:** /voted
 
-**Method:** GET || Post - with First/Second/Third name's
+**Method:** GET
 
-**Parameters**: None
+**Parameters**: firstname, secondname, thirdname - strings (first two is required)
 
 **Response sample:** 
 ```javascript
@@ -55,13 +55,13 @@ response: {
 
 * **Send Results**
 
-**Description:** Method send 5 parameters from test - returns 5 texts with desc
+**Description:** Method send 5 parameters from test and some other info - returns 5 texts with desc
 
 **Endpoint:** /results
 
-**Method:** GET || POST
+**Method:** POST
 
-**Parameters**: None
+**Parameters**: min 5 - extraversion, neuroticism, openness, consciousness, friendly - numbers. And maybe some other info(like gender, country and etc). This info saves as user
 
 **Response sample:** 
 ```javascript
